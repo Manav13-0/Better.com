@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Better Mortgage Clone",
+  title: "Manav",
   description: "A pixel-perfect clone of Better.com's website built with Next.js 15, React 19, and Tailwind CSS",
 };
 

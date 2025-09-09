@@ -13,7 +13,7 @@ const CompanyTimeline = () => {
                     
                     <div className="space-y-12">
                         <div className="relative flex items-center">
-                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-[#292B29] rounded-full flex items-center justify-center shadow-lg z-10">
+                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg z-10">
                                 <h3 className="font-bold text-white text-sm">2014</h3>
                             </div>
                             <div className="w-full pl-24 md:pl-0 md:w-5/12 md:pr-8">
@@ -24,7 +24,7 @@ const CompanyTimeline = () => {
                         </div>
 
                         <div className="relative flex items-center">
-                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-[#292B29] rounded-full flex items-center justify-center shadow-lg z-10">
+                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg z-10">
                                 <h3 className="font-bold text-white text-sm">2015</h3>
                             </div>
                             <div className="w-full pr-24 md:pr-0 md:w-5/12 md:ml-auto md:pl-8">
@@ -35,7 +35,7 @@ const CompanyTimeline = () => {
                         </div>
 
                         <div className="relative flex items-center">
-                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-[#292B29] rounded-full flex items-center justify-center shadow-lg z-10">
+                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg z-10">
                                 <h3 className="font-bold text-white text-sm">2016</h3>
                             </div>
                             <div className="w-full pl-24 md:pl-0 md:w-5/12 md:pr-8">
@@ -46,7 +46,7 @@ const CompanyTimeline = () => {
                         </div>
 
                         <div className="relative flex items-center">
-                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-[#292B29] rounded-full flex items-center justify-center shadow-lg z-10">
+                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg z-10">
                                 <h3 className="font-bold text-white text-sm">2017</h3>
                             </div>
                             <div className="w-full pr-24 md:pr-0 md:w-5/12 md:ml-auto md:pl-8">
@@ -57,7 +57,7 @@ const CompanyTimeline = () => {
                         </div>
 
                         <div className="relative flex items-center">
-                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-[#292B29] rounded-full flex items-center justify-center shadow-lg z-10">
+                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg z-10">
                                 <h3 className="font-bold text-white text-sm">2018</h3>
                             </div>
                             <div className="w-full pl-24 md:pl-0 md:w-5/12 md:pr-8">
@@ -68,7 +68,7 @@ const CompanyTimeline = () => {
                         </div>
 
                         <div className="relative flex items-center">
-                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-[#292B29] rounded-full flex items-center justify-center shadow-lg z-10">
+                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg z-10">
                                 <h3 className="font-bold text-white text-sm">2019</h3>
                             </div>
                             <div className="w-full pr-24 md:pr-0 md:w-5/12 md:ml-auto md:pl-8">
@@ -79,7 +79,7 @@ const CompanyTimeline = () => {
                         </div>
 
                         <div className="relative flex items-center">
-                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-[#292B29] rounded-full flex items-center justify-center shadow-lg z-10">
+                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg z-10">
                                 <h3 className="font-bold text-white text-sm">2022</h3>
                             </div>
                             <div className="w-full pl-24 md:pl-0 md:w-5/12 md:pr-8">
@@ -89,15 +89,17 @@ const CompanyTimeline = () => {
                             </div>
                         </div>
 
-                        <div className="relative">
-                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-[#292B29] rounded-full flex items-center justify-center shadow-lg z-10">
+                        <div className="relative flex items-center ">
+                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg z-10">
                                 <h3 className="font-bold text-white text-sm">2023</h3>
                             </div>
-                            <div className="space-y-8 pt-20">
+                           
                                 <div className="w-full pr-24 md:pr-0 md:w-5/12 md:ml-auto md:pl-8">
                                     <div className="bg-[#e8eae6] rounded-2xl p-6 md:p-8 shadow-sm">
                                         <p className="text-[#5a5d5a] leading-relaxed">Better Mortgage launches One Day Mortgage¹: The first offering to customers to go from application to <a style={{color: 'inherit', textDecoration: 'underline'}} href="/">full mortgage Commitment Letter within 24 hours</a> vs. typical industry process of 30+ days.</p>
                                     </div>
+                                </div>
+
                                 </div>
                                 <div className="w-full pl-24 md:pl-0 md:w-5/12 md:pr-8">
                                     <div className="bg-[#e8eae6] rounded-2xl p-6 md:p-8 shadow-sm">
@@ -109,17 +111,17 @@ const CompanyTimeline = () => {
                                         <p className="text-[#5a5d5a] leading-relaxed">Better Mortgage launches One Day Verified Approval Letter.</p>
                                     </div>
                                 </div>
-                            </div>
-                        </div>
+                            
+                        
 
                         <div className="relative flex items-center">
-                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-[#017848] rounded-full flex items-center justify-center shadow-lg z-10">
+                            <div className="absolute left-1/2 transform -translate-x-1/2 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg z-10">
                                 <h3 className="font-bold text-white text-sm">Today</h3>
                             </div>
                             <div className="w-full pl-24 md:pl-0 md:w-5/12 md:pr-8">
                                 <div className="bg-[#e8eae6] rounded-2xl p-6 md:p-8 shadow-sm">
                                     <p className="text-[#5a5d5a] leading-relaxed mb-6">You become part of the story by joining tens of thousands of happy Better Mortgage borrowers.</p>
-                                    <a className="inline-flex items-center justify-center px-8 py-4 bg-[#017848] text-white font-bold text-lg rounded-lg hover:bg-[#1ee07f] focus:bg-[#1ee07f] focus:outline-none focus:ring-4 focus:ring-[#1ee07f]/25 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1" href="/">
+                                    <a className="inline-flex items-center justify-center px-8 py-4 bg-green-500 text-white font-bold text-lg rounded-lg hover:bg-[#1ee07f] focus:bg-[#1ee07f] focus:outline-none focus:ring-4 focus:ring-[#1ee07f]/25 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1" href="/">
                                         Get started
                                     </a>
                                 </div>

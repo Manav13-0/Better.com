@@ -17,9 +17,7 @@ const FloatingNavbar = () => {
         <>
             
             <nav className="fixed bottom-4 left-1/2 transform -translate-x-1/2 z-50 bg-white shadow-lg rounded-2xl px-6 py-3">
-                <h6 className="text-xs pb-4 text-yellow-800 font-medium">
-                    Note: Floating navbar added for easy navigation (not part of original Better.com design)
-                </h6>
+                
                 <div className="flex items-center justify-around space-x-8">
                     {navItems.map((item) => (
                         <Link
